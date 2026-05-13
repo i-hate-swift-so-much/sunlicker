@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "cammy.lick.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+      "WorldRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

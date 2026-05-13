@@ -1,0 +1,7 @@
+{
+  "lick": {
+    "subtitle": "sound.sun_licker.lick",
+    "category": "player",
+    "sounds": ["sun_licker:lick1", "sun_licker:lick2", "sun_licker:sigh1", "sun_licker:sigh2"]
+  }
+}
